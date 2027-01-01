@@ -1,0 +1,7 @@
+/target/
+/release/
+/PortaNest.exe
+/PortaNest.scan
+*.pfx
+*.p12
+.env

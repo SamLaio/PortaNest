@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>PortaNest</title>
+  <defs>
+    <linearGradient id="back" x2=".9" y2="1">
+      <stop stop-color="#2558cb"/><stop offset="1" stop-color="#102865"/>
+    </linearGradient>
+    <linearGradient id="card" x2="1" y2=".4">
+      <stop stop-color="#ffb334"/><stop offset="1" stop-color="#ffdf68"/>
+    </linearGradient>
+    <linearGradient id="front" x1=".18" x2=".73" y2="1">
+      <stop stop-color="#16cde2"/><stop offset=".52" stop-color="#0884e7"/><stop offset="1" stop-color="#2249cf"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#back)" d="M10 55Q10 26 39 26H90Q102 26 110 35L126 52H214Q244 52 244 82V199Q244 231 212 231H44Q10 231 10 197Z"/>
+  <rect x="66" y="44" width="153" height="109" rx="17" fill="url(#card)" transform="rotate(-9 142 98)"/>
+  <path fill="#dffcff" d="M32 92V76Q32 62 46 62H113L132 78H209Q224 78 224 93V145H32Z"/>
+  <path fill="#0c329b" d="M9 87H94Q104 87 113 94L132 108H247L241 203Q239 232 210 232H44Q16 232 14 204Z"/>
+  <path fill="url(#front)" d="M5 100Q4 79 25 79H92Q104 79 113 87L126 97Q131 101 141 101H232Q253 101 251 122L241 198Q238 226 211 226H45Q17 226 14 199Z"/>
+  <path fill="#82f6ff" d="M6 94Q7 79 25 79H92Q104 79 113 87L126 97Q131 101 141 101H232Q248 101 250 114Q245 105 232 105H141Q130 105 124 100L111 90Q103 83 92 83H25Q11 83 6 94Z"/>
+  <path fill="#0a48ac" opacity=".56" d="m68 159 120-39q8-2 5 5l-39 82q-3 6-8 2l-27-24-18 15 1-23Z"/>
+  <path fill="#aef4ff" d="m101 165 1 29q0 5 4 1l25-22 52-53Z"/>
+  <path fill="white" d="m65 151 124-37q8-2 5 5l-40 82q-3 6-8 2l-34-31 51-39-62 32-36-8q-8-3 0-6Z"/>
+</svg>
