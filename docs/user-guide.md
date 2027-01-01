@@ -1,6 +1,6 @@
 # PortaNest 使用指南
 
-[快速開始](../README.md) · [程式庫](#指定掃描資料夾) · [主畫面](#使用方式) · [匯出 EFU](#匯出-everything-清單) · [安裝](#安裝新軟體) · [更新](#檢查更新) · [備份與還原](#備份重設與移除)
+[快速開始](../README.md) · [程式庫](#指定掃描資料夾) · [主畫面](#使用方式) · [匯出 EFU](#匯出-everything-清單) · [安裝](#安裝新軟體) · [更新](#檢查更新) · [備份與還原](#備份重設與移除) · [參考程式與資料來源](#參考程式與資料來源)
 
 以下截圖使用示範程式庫。實際軟體清單、版本和可用更新會依你的程式庫與下載來源而異。
 
@@ -106,6 +106,18 @@
 - **移除軟體並保留備份** 把整個套件移至備份區。若要取回，確認同名資料夾不存在，將備份中 `Removed` 下的套件資料夾搬回目前的程式庫，再按 **F5**。
 
 請只使用可信任的軟體庫，避免同時用多個選單安裝或管理相同軟體。
+
+## 參考程式與資料來源
+
+PortaNest 可獨立執行。以下程式是設計操作流程及核對檔案格式時的參考。
+
+| 參考程式 | PortaNest 如何使用這些資訊 |
+| --- | --- |
+| [PortableApps.com Platform](https://portableapps.com/) 30.7 | 參考選單的掃描與分類方式，讀取套件的 `appinfo.ini` 和原版選單設定，沿用顯示名稱、最愛、隱藏狀態及啟動次數。 |
+| PortableApps.com Updater（`PortableAppsUpdater.exe`） | 參考「安裝新軟體」和「檢查更新」的操作流程。PortaNest 自行比對版本，不呼叫原廠更新器，兩者收錄的軟體可能不同。 |
+| [Everything](https://www.voidtools.com/support/everything/file_lists/) 1.4.1.1032 | 依照 Everything 的檔案清單格式，將篩選後的啟動檔匯出為 `.efu`。匯出時不必安裝 Everything。 |
+
+可攜套件的版本與下載位置主要來自 [PortableApps.com 在 SourceForge 的公開目錄](https://sourceforge.net/projects/portableapps/files/)。部分獨立版則使用 [Scoop Extras](https://github.com/ScoopInstaller/Extras) 的版本、下載網址和 SHA-256。使用這些清單不需要安裝 Scoop。
 
 [開發與測試](development.md) · [原版動作與相容範圍](compatibility.md)
 

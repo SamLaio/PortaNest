@@ -38,7 +38,13 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\target\release\PortaNest.exe
 
 圖形介面讀取與 EXE 同目錄的 `PortaNest.scan`。內容是 UTF-8 單行絕對路徑，指向軟體庫根目錄。沒有有效設定時，必須經過選擇器確認才能載入程式庫。安裝、更新、啟動與管理沿用當前 `Catalog.platform`。切換時先驗證路徑與載入新庫，成功後才替換設定檔。該檔含本機路徑，不隨 EXE 交付。測試時從外置目錄和內置平台各啟動一次，驗證首次選擇、取消、切換、重新開啟、失效提示及排除自身。
 
-建置腳本以 Cargo 版號產生 Windows 版本資源。驗收時另核對 `(Get-Item .\target\release\PortaNest.exe).VersionInfo` 的 FileVersion 和 ProductVersion。版本目錄內的 `release-notes.md` 僅擷取 CHANGELOG 中對應版本的區段。
+建置腳本以 Cargo 版號產生 Windows 版本資源。驗收時另核對 `(Get-Item .\target\release\PortaNest.exe).VersionInfo` 的 FileVersion 和 ProductVersion。
+
+## 發行說明與附件
+
+從 [CHANGELOG](../CHANGELOG.md) 擷取當版變更，寫入 `release/<版本>/release-notes.md`。附上該版本標籤下的 `LICENSE` 與 `THIRD-PARTY-NOTICES.txt` 連結。在末尾的「檔案校驗」註明檔名、架構及簽章狀態，並將最終 EXE 的完整 SHA-256 單獨放在純文字程式碼區塊。
+
+GitHub Release 沿用同一份說明，只上傳 `PortaNest.exe`。確認 GitHub 自動產生的 ZIP 與 tar.gz 都含授權文件，並從公開下載連結核對 EXE 的 SHA-256。
 
 ## 唯讀掃描
 
